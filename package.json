@@ -1,0 +1,14 @@
+{
+  "name": "smart-sprouts-prototype",
+  "version": "1.0.0",
+  "description": "Smart Sprouts - AI Smart Irrigation Mobile App Prototype",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
